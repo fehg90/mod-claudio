@@ -1,0 +1,9 @@
+{
+  "name": "claude-version-mod",
+  "version": "0.1.0",
+  "description": "Mostra nella barra di stato la versione di Claude Code in uso",
+  "license": "MIT",
+  "author": {
+    "name": "fehg90"
+  }
+}
