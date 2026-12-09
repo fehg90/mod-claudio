@@ -1,7 +1,7 @@
 # claude-mods
 Repository dove installare mods per Claude Code.
 
-## claude-version-mod
+## versione-claudio
 
 Mostra nella barra di stato, sotto il prompt, la versione di Claude Code in uso (es. `Claude Code 2.1.340`).
 Aggiunge anche il comando `/versione`, che scrive la stessa informazione nella chat.
@@ -11,13 +11,13 @@ Aggiunge anche il comando `/versione`, che scrive la stessa informazione nella c
 Al prompt di una sessione Claude Code nel terminale:
 
 ```
-/plugin install claude-version-mod --marketplace fehg90/claude-mods
+/plugin install versione-claudio --marketplace fehg90/claude-mods
 ```
 
 Da una shell:
 
 ```bash
-claude plugin install claude-version-mod --marketplace fehg90/claude-mods
+claude plugin install versione-claudio --marketplace fehg90/claude-mods
 ```
 
 Rispondi `y` alla domanda "Add marketplace?" e scegli l'ambito `user` (il primo) con Invio:

@@ -1,7 +1,14 @@
 {
-  "name": "claude-mods",
-  "owner": { "name": "fehg90" },
+  "name": "mod-claudio",
+  "description": "Mod per Claude Code di fehg90",
+  "owner": {
+    "name": "fehg90"
+  },
   "plugins": [
-    { "name": "claude-version-mod", "source": "./claude-version-mod", "description": "Mostra nella barra di stato la versione di Claude Code in uso" }
+    {
+      "name": "versione-claudio",
+      "source": "./versione-claudio",
+      "description": "Mostra nella barra di stato la versione di Claude Code in uso"
+    }
   ]
 }
