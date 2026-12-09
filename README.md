@@ -1,4 +1,4 @@
-# claude-mods
+# mod-claudio
 Repository dove installare mods per Claude Code.
 
 ## versione-claudio
@@ -11,20 +11,20 @@ Aggiunge anche il comando `/versione`, che scrive la stessa informazione nella c
 Al prompt di una sessione Claude Code nel terminale:
 
 ```
-/plugin install versione-claudio --marketplace fehg90/claude-mods
+/plugin install versione-claudio --marketplace fehg90/mod-claudio
 ```
 
 Da una shell:
 
 ```bash
-claude plugin install versione-claudio --marketplace fehg90/claude-mods
+claude plugin install versione-claudio --marketplace fehg90/mod-claudio
 ```
 
 Rispondi `y` alla domanda "Add marketplace?" e scegli l'ambito `user` (il primo) con Invio:
 la mod resta attiva in tutte le sessioni successive.
 
 Nell'app desktop, dove `/plugin` non funziona: clicca **+** accanto al riquadro del prompt,
-poi **Plugins** → **Add marketplace** con `fehg90/claude-mods`, poi **Add plugin**.
+poi **Plugins** → **Add marketplace** con `fehg90/mod-claudio`, poi **Add plugin**.
 
 ## Licenza
 
